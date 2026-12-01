@@ -1,0 +1,35 @@
+{
+  "name": "source-filter",
+  "version": "0.1.0",
+  "description": "选题初筛与信源判断：只把一手、外面有人接、素材够拍的动态留下来。",
+  "author": {
+    "name": "hanpangzi-z",
+    "url": "https://github.com/hanpangzi-z"
+  },
+  "homepage": "https://github.com/hanpangzi-z/source-filter",
+  "repository": "https://github.com/hanpangzi-z/source-filter",
+  "license": "MIT",
+  "keywords": [
+    "source",
+    "filter",
+    "chinese",
+    "skills",
+    "agent"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Source Filter",
+    "shortDescription": "按信源和讨论热度筛选值不值得做的选题",
+    "longDescription": "判断一条新动态要不要提醒、要不要拍：先看来源是不是一手，外面有没有人接，有没有实质变化和能进画面的素材。不够的只记账，不打扰。",
+    "developerName": "hanpangzi-z",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "websiteURL": "https://github.com/hanpangzi-z/source-filter",
+    "defaultPrompt": [
+      "用 $source-filter 判断这条动态值不值得拍、要不要提醒。只看一手信源、外面有没有人接、有没有实质变化和能进画面的素材。"
+    ],
+    "brandColor": "#1F3A2E"
+  }
+}
